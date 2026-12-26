@@ -1,0 +1,10 @@
+target/
+node_modules/
+dist/
+*.db
+.env.local
+application-local.properties
+.classpath
+.project
+.settings/
+*.launch
